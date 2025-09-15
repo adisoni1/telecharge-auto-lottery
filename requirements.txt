@@ -1,2 +1,3 @@
-asyncio
-playwright
+bs4
+dotenv
+requests
